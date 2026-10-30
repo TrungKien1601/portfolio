@@ -1,0 +1,129 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 320" width="100%" height="100%">
+  <defs>
+    <!-- Background Gradient -->
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0f172a" />
+      <stop offset="50%" stop-color="#1e1b4b" />
+      <stop offset="100%" stop-color="#090d16" />
+    </linearGradient>
+
+    <!-- Border Glow Gradient -->
+    <linearGradient id="ringGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#6366f1" />
+      <stop offset="50%" stop-color="#8b5cf6" />
+      <stop offset="100%" stop-color="#06b6d4" />
+    </linearGradient>
+
+    <!-- Hoodie / Clothing Gradient -->
+    <linearGradient id="hoodieGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#312e81" />
+      <stop offset="100%" stop-color="#1e1b4b" />
+    </linearGradient>
+
+    <!-- Skin Tone Gradient -->
+    <linearGradient id="skinGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#fed7aa" />
+      <stop offset="100%" stop-color="#fdba74" />
+    </linearGradient>
+
+    <!-- Hair Gradient -->
+    <linearGradient id="hairGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1e293b" />
+      <stop offset="100%" stop-color="#0f172a" />
+    </linearGradient>
+
+    <!-- Glow Filter -->
+    <filter id="glow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="8" result="blur" />
+      <feComposite in="SourceGraphic" in2="blur" operator="over" />
+    </filter>
+  </defs>
+
+  <!-- Outer Glow Ring -->
+  <circle cx="160" cy="160" r="148" fill="none" stroke="url(#ringGrad)" stroke-width="4" filter="url(#glow)" opacity="0.6" />
+  <circle cx="160" cy="160" r="148" fill="none" stroke="url(#ringGrad)" stroke-width="3" />
+
+  <!-- Base Circle Background -->
+  <circle cx="160" cy="160" r="142" fill="url(#bgGrad)" />
+
+  <!-- Background Tech Grid Lines & Circles -->
+  <circle cx="160" cy="160" r="115" fill="none" stroke="#6366f1" stroke-width="1" stroke-dasharray="6,8" opacity="0.25" />
+  <circle cx="160" cy="160" r="85" fill="none" stroke="#06b6d4" stroke-width="1" stroke-dasharray="4,6" opacity="0.2" />
+
+  <!-- Clip Path to keep avatar inside circle -->
+  <g clip-path="url(#circleClip)">
+    <clipPath id="circleClip">
+      <circle cx="160" cy="160" r="142" />
+    </clipPath>
+
+    <!-- Ambient Backlight -->
+    <circle cx="160" cy="100" r="70" fill="#6366f1" opacity="0.15" filter="url(#glow)" />
+
+    <!-- Developer Body / Shoulders -->
+    <!-- Dark Tech Hoodie -->
+    <path d="M70 320 C70 240, 110 220, 160 220 C210 220, 250 240, 250 320 Z" fill="url(#hoodieGrad)" />
+    
+    <!-- Inner Hoodie Collar / Neckline -->
+    <path d="M125 224 Q160 250 195 224 Q185 270 160 270 Q135 270 125 224 Z" fill="#4338ca" opacity="0.5" />
+    <path d="M140 230 Q160 255 180 230" fill="none" stroke="#6366f1" stroke-width="2" />
+
+    <!-- Neck -->
+    <path d="M142 180 L142 225 Q160 235 178 225 L178 180 Z" fill="url(#skinGrad)" />
+    <!-- Neck Shadow -->
+    <path d="M142 180 Q160 196 178 180 L178 190 Q160 206 142 190 Z" fill="#fb923c" opacity="0.3" />
+
+    <!-- Face -->
+    <ellipse cx="160" cy="148" rx="42" ry="50" fill="url(#skinGrad)" />
+
+    <!-- Ears -->
+    <ellipse cx="117" cy="150" rx="7" ry="12" fill="url(#skinGrad)" />
+    <ellipse cx="203" cy="150" rx="7" ry="12" fill="url(#skinGrad)" />
+
+    <!-- Modern Stylish Hair -->
+    <path d="M116 140 C114 110, 130 92, 160 92 C190 92, 206 110, 204 140 C198 120, 185 112, 160 114 C135 116, 122 124, 116 140 Z" fill="url(#hairGrad)" />
+    <!-- Top Hair Volume & Strands -->
+    <path d="M125 110 Q145 78 175 88 Q195 94 205 118 Q195 102 170 102 Q140 102 125 110 Z" fill="#334155" />
+
+    <!-- Eyes (Friendly & Focused) -->
+    <ellipse cx="145" cy="146" rx="4.5" ry="5.5" fill="#0f172a" />
+    <ellipse cx="175" cy="146" rx="4.5" ry="5.5" fill="#0f172a" />
+    <circle cx="146.5" cy="144.5" r="1.5" fill="#ffffff" />
+    <circle cx="176.5" cy="144.5" r="1.5" fill="#ffffff" />
+
+    <!-- Eyebrows -->
+    <path d="M136 137 Q146 133 154 137" fill="none" stroke="#1e293b" stroke-width="3" stroke-linecap="round" />
+    <path d="M166 137 Q174 133 184 137" fill="none" stroke="#1e293b" stroke-width="3" stroke-linecap="round" />
+
+    <!-- Nose -->
+    <path d="M160 148 L157 158 Q160 162 163 158 Z" fill="#ea580c" opacity="0.3" />
+
+    <!-- Friendly Confident Smile -->
+    <path d="M148 170 Q160 180 172 170" fill="none" stroke="#9a3412" stroke-width="2.8" stroke-linecap="round" />
+
+    <!-- Modern Smart Glasses (Subtle High-Tech Accent) -->
+    <rect x="131" y="138" width="26" height="18" rx="5" fill="rgba(99, 102, 241, 0.08)" stroke="#818cf8" stroke-width="2" />
+    <rect x="163" y="138" width="26" height="18" rx="5" fill="rgba(99, 102, 241, 0.08)" stroke="#818cf8" stroke-width="2" />
+    <path d="M157 146 L163 146" stroke="#818cf8" stroke-width="2" />
+    <path d="M120 144 L131 144" stroke="#818cf8" stroke-width="1.8" />
+    <path d="M189 144 L200 144" stroke="#818cf8" stroke-width="1.8" />
+    <!-- Glasses Reflection -->
+    <line x1="135" y1="141" x2="142" y2="148" stroke="#ffffff" stroke-width="1.5" opacity="0.6" stroke-linecap="round" />
+    <line x1="167" y1="141" x2="174" y2="148" stroke="#ffffff" stroke-width="1.5" opacity="0.6" stroke-linecap="round" />
+  </g>
+
+  <!-- Floating Tech Badge: .NET / C# -->
+  <g transform="translate(210, 220)">
+    <rect width="78" height="28" rx="8" fill="#1e1b4b" stroke="#8b5cf6" stroke-width="1.5" filter="url(#glow)" />
+    <text x="39" y="18" fill="#c084fc" font-family="'JetBrains Mono', monospace" font-size="12" font-weight="bold" text-anchor="middle">.NET / C#</text>
+  </g>
+
+  <!-- Floating Tech Badge: Software Engineer Tag -->
+  <g transform="translate(32, 220)">
+    <rect width="68" height="28" rx="8" fill="#0f172a" stroke="#06b6d4" stroke-width="1.5" filter="url(#glow)" />
+    <text x="34" y="18" fill="#38bdf8" font-family="'JetBrains Mono', monospace" font-size="12" font-weight="bold" text-anchor="middle">&lt;Dev /&gt;</text>
+  </g>
+
+  <!-- Active Status Green Radar Dot -->
+  <circle cx="236" cy="74" r="9" fill="#10b981" />
+  <circle cx="236" cy="74" r="14" fill="none" stroke="#10b981" stroke-width="2" opacity="0.6" />
+</svg>
