@@ -4,7 +4,7 @@ import {
   Award, 
   Server, 
   Database, 
-  Cpu, 
+  Layout, 
   Sparkles, 
   MapPin, 
   Calendar,
@@ -17,32 +17,32 @@ import { portfolioData } from '../data/portfolioData';
 export default function About() {
   const services = [
     {
+      icon: <Layout size={32} />,
+      title: "Fullstack Web Development",
+      subtitle: "End-to-End Product Architecture",
+      desc: "Architecting responsive, accessible client interfaces with React & TypeScript backed by robust, high-throughput ASP.NET Core and Node.js services.",
+      highlight: "React.js & .NET Core"
+    },
+    {
       icon: <Server size={32} />,
-      title: "Backend & .NET Architecture",
-      subtitle: "Clean Architecture & Scalable APIs",
-      desc: "Building modular backend services using ASP.NET Core with strict OOP/SOLID compliance, Dependency Injection, and layered enterprise design.",
-      highlight: "ASP.NET Core 9 & C#"
+      title: "Scalable Backend & APIs",
+      subtitle: "Clean Architecture & Microservices",
+      desc: "Building maintainable server architectures adhering to SOLID principles, Dependency Injection, JWT authentication, and structured RESTful contracts.",
+      highlight: ".NET 9 & C#"
     },
     {
       icon: <Database size={32} />,
-      title: "SQL Performance Tuning",
+      title: "Database Performance Tuning",
       subtitle: "Execution Plans & Index Optimization",
-      desc: "Analyzing SQL Server execution plans, designing non-clustered covering indexes, and restructuring queries to cut execution time by ~45%.",
+      desc: "Refactoring relational queries, establishing covering non-clustered indexes in SQL Server, and configuring in-memory cache to reduce fullstack latency.",
       highlight: "SQL Server & PostgreSQL"
     },
     {
-      icon: <Cpu size={32} />,
-      title: "IoT & Real-time Sync",
-      subtitle: "Hardware Socket Integration",
-      desc: "Engineering real-time socket and serial pipelines connecting physical industrial scale devices to backend database servers with <150ms latency.",
-      highlight: "Python, Serial & Sockets"
-    },
-    {
       icon: <Sparkles size={32} />,
-      title: "AI Integration & Mobile",
-      subtitle: "Smart Gemini API & Caching",
-      desc: "Integrating Google Gemini Multimodal APIs into Flutter apps with in-memory caching policies to optimize token usage and achieve sub-1.2s response times.",
-      highlight: "Flutter & Gemini API"
+      title: "AI Integration & IoT Cloud",
+      subtitle: "Smart Gemini API & Hardware Streams",
+      desc: "Bridging real-time industrial hardware telemetry streams and multimodal generative AI capabilities into modern, interactive web dashboards.",
+      highlight: "Cloud, AI & IoT Sync"
     }
   ];
 
@@ -59,13 +59,13 @@ export default function About() {
         <div className="section-header">
           <div className="section-badge">
             <GraduationCap size={14} />
-            <span>Profile & Engineering Foundation</span>
+            <span>Profile & Fullstack Foundation</span>
           </div>
           <h2 className="section-title">
             About Me & <span className="mz-neon-text">Technical Foundation</span>
           </h2>
           <p className="section-subtitle">
-            Software Engineer dedicated to architecting stable, high-performance, and secure enterprise solutions.
+            Fullstack Developer dedicated to architecting stable, high-performance, and responsive end-to-end web applications.
           </p>
         </div>
 
@@ -86,7 +86,7 @@ export default function About() {
               {/* Bio Details */}
               <div className="about-bio-text">
                 <h3 className="about-bio-title">
-                  I'm <span className="mz-neon-text">{portfolioData.personal.name}</span>, a Software Engineer focused on Backend Systems.
+                  I'm <span className="mz-neon-text">{portfolioData.personal.name}</span>, a Fullstack Developer focused on End-to-End Modern Web Systems.
                 </h3>
                 <p className="about-bio-desc">
                   {portfolioData.personal.bioEn}
@@ -118,10 +118,10 @@ export default function About() {
               <span>Core Specializations</span>
             </div>
             <h2 className="section-title">
-              Areas of <span className="mz-neon-text">Core Expertise</span>
+              Fullstack <span className="mz-neon-text">Areas of Expertise</span>
             </h2>
             <p className="section-subtitle">
-              Key engineering capabilities and production methodologies applied directly across enterprise systems.
+              Comprehensive client-to-server engineering capabilities applied across modern commercial products.
             </p>
           </div>
 

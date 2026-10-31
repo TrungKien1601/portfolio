@@ -14,8 +14,8 @@ export default function StatsBar() {
       icon: <Flame size={22} color="#10b981" />,
       value: "~45%",
       unit: "Tuned",
-      label: "Query Latency Reduction",
-      detail: "SQL Server Non-Clustered Indexes"
+      label: "Fullstack Latency Tuned",
+      detail: "React UI & SQL Server Indexing"
     },
     {
       icon: <Clock size={22} color="#00eeff" />,

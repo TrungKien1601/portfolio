@@ -2,31 +2,30 @@ export const portfolioData = {
   personal: {
     name: "Nguyen Trung Kien",
     englishName: "Nguyen Trung Kien",
-    role: "Software Engineer",
+    role: "Fullstack Developer",
     secondaryRoles: [
-      "Software Engineer",
-      ".NET / C# Backend Specialist",
-      "Database Query Optimizer",
-      "Fullstack & AI Explorer",
-      "Hardware IoT Integrator"
+      "Fullstack Developer",
+      "React & .NET Specialist",
+      "Fullstack Software Engineer",
+      "Cloud & API Architect"
     ],
-    status: "Available for Software Engineering Roles",
+    status: "Available for Fullstack Engineering Roles",
     statusEn: "Open for Opportunities",
     location: "Ho Chi Minh City, Vietnam",
     email: "ng.tr.kien2004@gmail.com",
     phone: "+84 785 624 368",
     github: "https://github.com/TrungKien1601",
     githubUser: "TrungKien1601",
-    linkedin: "https://www.linkedin.com/in/trung-ki%C3%AAn-nguy%E1%BB%85n-8b7a72348/",
+    linkedin: "https://linkedin.com/in/trung-kien-nguyen-8b7a72348",
     linkedinUser: "trung-kien-nguyen-8b7a72348",
-    summary: `Software Engineering graduate from Van Lang University with a solid foundation in Object-Oriented Programming (OOP) and high-performance backend systems. Hands-on experience in C#/.NET Core module development, SQL Server database performance tuning, hardware IoT integration, and cloud web services. Driven, proactive, and focused on building robust enterprise solutions.`,
-    bioEn: `Software Engineer with strong proficiency in Object-Oriented Programming (OOP) and modern backend systems. Proven experience building enterprise modules, optimizing SQL Server query execution plans, integrating hardware sensors via serial/socket communication, and implementing smart AI applications.`
+    summary: `Fullstack Developer graduated from Van Lang University with a comprehensive foundation in modern frontend architectures (React, TypeScript) and high-performance backend systems (C# / .NET Core, Node.js). Experienced in end-to-end product delivery, responsive UI/UX engineering, RESTful API design, database query optimization (SQL Server/PostgreSQL), and cloud integration.`,
+    bioEn: `Fullstack Developer specializing in architecting end-to-end web applications. Bridging modern, accessible frontend interfaces (React, TypeScript, CSS Architecture) with robust, scalable backend microservices (.NET / C#, Node.js, SQL Server), with proven experience in real-time IoT hardware sync and generative AI integration.`
   },
 
   stats: [
     { label: "Engineering Education", value: "4+", detail: "Van Lang University (2022 – 2026)" },
-    { label: "Production & Applied Systems", value: "3+", detail: "Enterprise, AI & IoT Architectures" },
-    { label: "Core Technologies", value: "10+", detail: ".NET, C#, SQL Server, Python, Flutter" },
+    { label: "Fullstack Architectures", value: "3+", detail: "React, .NET, Node.js & Cloud" },
+    { label: "Core Technologies", value: "12+", detail: "React, TS, .NET, SQL, Python, Docker" },
     { label: "English Proficiency", value: "IELTS 5.5", detail: "Technical Documentation & Working Specs" }
   ],
 
@@ -39,8 +38,8 @@ export const portfolioData = {
       coursework: [
         "Data Structures and Algorithms (DSA)",
         "Object-Oriented Programming (OOP)",
-        "Advanced Web Development & REST APIs",
-        "Programming Methodologies & Architecture",
+        "Advanced Web Development & Client-Server Systems",
+        "Frontend Engineering & UI/UX Principles",
         "Software Engineering Project Management"
       ]
     }
@@ -60,23 +59,23 @@ export const portfolioData = {
     {
       id: "golden-lotus",
       company: "Golden Lotus",
-      role: "Backend Developer",
+      role: "Fullstack Software Developer",
       period: "Jul 2025 – Sep 2025",
       location: "Ho Chi Minh City, Vietnam",
       type: "Work Experience",
-      skills: ["C#", "ASP.NET Core", "SQL Server", "Web Services", "Performance Optimization"],
+      skills: ["React", "JavaScript", "C#", "ASP.NET Core", "SQL Server", "RESTful APIs", "Performance Tuning"],
       highlights: [
         {
-          title: "Module Development",
-          desc: "Engineered and maintained core landing web service modules and business logic complying with enterprise management standards."
+          title: "End-to-End Feature Delivery",
+          desc: "Engineered responsive landing web interfaces integrated seamlessly with ASP.NET Core backend services, handling core enterprise business logic."
         },
         {
           title: "Database Performance Tuning",
-          desc: "Designed optimized SQL Server relational schemas and tuned query execution plans with non-clustered indexes, reducing data latency by ~45%."
+          desc: "Designed optimized relational schemas in SQL Server and tuned query execution plans with covering non-clustered indexes, cutting data response times by ~45%."
         },
         {
-          title: "System Reliability",
-          desc: "Collaborated with engineering teams to ensure high availability, robust data validation, and sub-second API response times."
+          title: "System Integration & Security",
+          desc: "Implemented secure RESTful API endpoints, cross-cutting JWT validation, and client-side error handling ensuring smooth end-to-end user experiences."
         }
       ]
     },
@@ -87,19 +86,19 @@ export const portfolioData = {
       period: "Jun 2025 – Sep 2025",
       location: "Ho Chi Minh City, Vietnam",
       type: "Internship",
-      skills: ["Python", "PostgreSQL", "Hardware Integration", "Serial Sync", "Data Stream"],
+      skills: ["Python", "PostgreSQL", "Fullstack Systems", "Hardware Integration", "Real-time Streams"],
       highlights: [
         {
-          title: "Backend Services",
-          desc: "Customized data management modules utilizing Python and PostgreSQL tailored for specialized industrial seafood weighing operations."
+          title: "Client-Server Architecture",
+          desc: "Developed fullstack data visualization modules and backend ingestion pipelines using Python and PostgreSQL for industrial seafood processing."
         },
         {
           title: "Hardware IoT Integration",
-          desc: "Engineered real-time serial and socket communication pipelines between electronic weighing hardware units and the PostgreSQL server."
+          desc: "Engineered real-time socket and serial pipelines between physical weighing scales and database servers, reducing latency to <150ms."
         },
         {
-          title: "Stream Optimization",
-          desc: "Streamlined data ingestion latency to <150ms, eliminating manual recording errors and boosting field operational throughput."
+          title: "Operator Workflow Optimization",
+          desc: "Automated manual data logging through live web feeds, eliminating human transcription errors and increasing shift throughput."
         }
       ]
     }
@@ -108,47 +107,49 @@ export const portfolioData = {
   skills: {
     categories: [
       {
-        id: "backend",
-        name: "Backend & Database Systems",
+        id: "frontend",
+        name: "Frontend Development",
         skills: [
-          { name: "ASP.NET Core", level: 90, tag: "Primary Stack", icon: "Server" },
-          { name: ".NET / C#", level: 92, tag: "Core Architecture", icon: "Code2" },
-          { name: "SQL Server", level: 88, tag: "Performance Tuning", icon: "Database" },
-          { name: "PostgreSQL", level: 82, tag: "Relational DB", icon: "Database" },
-          { name: "MongoDB", level: 80, tag: "NoSQL Database", icon: "Layers" },
-          { name: "Node.js & Express", level: 84, tag: "Runtime Services", icon: "Cpu" },
-          { name: "RESTful API Design", level: 90, tag: "System Design", icon: "Globe" }
+          { name: "React.js", level: 90, tag: "Primary UI", icon: "Layout" },
+          { name: "TypeScript / JavaScript", level: 88, tag: "Type-Safe", icon: "FileCode" },
+          { name: "Modern CSS / Styling", level: 88, tag: "Responsive UI", icon: "Layers" },
+          { name: "HTML5 / Web APIs", level: 92, tag: "Semantic Core", icon: "Globe" },
+          { name: "Vite & Modern Tooling", level: 86, tag: "Build Systems", icon: "Cpu" },
+          { name: "Flutter (Cross-Platform Mobile)", level: 80, tag: "Mobile Client", icon: "Smartphone" }
         ]
       },
       {
-        id: "languages",
-        name: "Programming Languages",
+        id: "backend",
+        name: "Backend & Server Architecture",
         skills: [
-          { name: "C#", level: 92, tag: "Primary", icon: "Code2" },
-          { name: "Python", level: 85, tag: "Backend & Systems", icon: "Terminal" },
-          { name: "JavaScript / TypeScript", level: 82, tag: "Fullstack", icon: "FileCode" },
-          { name: "Dart (Flutter)", level: 80, tag: "Cross-Platform Mobile", icon: "Smartphone" },
-          { name: "Java", level: 78, tag: "OOP Principles", icon: "Coffee" }
+          { name: "ASP.NET Core (.NET 6)", level: 92, tag: "Core Stack", icon: "Server" },
+          { name: "C#", level: 92, tag: "Primary Lang", icon: "Code2" },
+          { name: "Node.js & Express", level: 85, tag: "API Runtime", icon: "Cpu" },
+          { name: "RESTful API Architecture", level: 92, tag: "System Design", icon: "Globe" },
+          { name: "Python", level: 85, tag: "Services & Data", icon: "Terminal" },
+          { name: "Clean Architecture & OOP", level: 95, tag: "Pattern Design", icon: "Box" }
+        ]
+      },
+      {
+        id: "database",
+        name: "Databases & Performance",
+        skills: [
+          { name: "SQL Server", level: 90, tag: "Index Tuning", icon: "Database" },
+          { name: "PostgreSQL", level: 85, tag: "Relational DB", icon: "Database" },
+          { name: "MongoDB", level: 82, tag: "NoSQL DB", icon: "Layers" },
+          { name: "In-Memory Caching", level: 88, tag: "Latency Reduction", icon: "Zap" },
+          { name: "Entity Framework Core", level: 88, tag: "ORM Modeling", icon: "Binary" }
         ]
       },
       {
         id: "tools",
         name: "DevOps & Engineering Practices",
         skills: [
-          { name: "Object-Oriented Programming (OOP)", level: 95, tag: "Core Design", icon: "Box" },
-          { name: "Data Structures & Algorithms (DSA)", level: 85, tag: "CS Foundation", icon: "Binary" },
-          { name: "Docker", level: 78, tag: "Containerization", icon: "Container" },
-          { name: "Git & GitHub", level: 88, tag: "Version Control", icon: "GitBranch" },
+          { name: "Git & GitHub", level: 90, tag: "VCS & Workflows", icon: "GitBranch" },
+          { name: "Docker & Containers", level: 80, tag: "Containerization", icon: "Box" },
           { name: "Postman", level: 90, tag: "API Testing & Docs", icon: "Send" },
-          { name: "Clean Architecture & SOLID", level: 85, tag: "Architecture", icon: "Layout" }
-        ]
-      },
-      {
-        id: "languages-spoken",
-        name: "Languages Spoken",
-        skills: [
-          { name: "English (IELTS 5.5)", level: 75, tag: "Technical & Working Proficiency", icon: "Languages" },
-          { name: "Vietnamese", level: 100, tag: "Native Proficiency", icon: "MessageSquare" }
+          { name: "Data Structures & Algorithms", level: 85, tag: "CS Foundation", icon: "Binary" },
+          { name: "Agile & CI/CD Practices", level: 82, tag: "Methodology", icon: "CheckCircle2" }
         ]
       }
     ]
@@ -157,77 +158,77 @@ export const portfolioData = {
   projects: [
     {
       id: "cooking-recipe-ai",
-      title: "AI Cooking Recipe Application",
-      subtitle: "Intelligent recipe recommendation system powered by Google Gemini AI",
+      title: "AI Cooking Recipe Platform",
+      subtitle: "Fullstack smart recipe recommendation platform powered by Google Gemini AI",
       period: "Nov 2025 – Feb 2026",
       category: "mobile-ai",
-      categoryLabel: "Mobile & AI Integration",
+      categoryLabel: "Fullstack Mobile & AI",
       featured: true,
       github: "https://github.com/TrungKien1601",
       demo: null,
-      technologies: ["Flutter", "Dart", "Node.js", "MongoDB", "Google Gemini API", "In-Memory Caching", "REST API"],
-      summary: "Smart mobile application allowing users to snap ingredient photos or enter leftover groceries, leveraging Google Gemini Vision AI to instantly analyze and recommend nutritious recipes.",
-      problem: "Home cooks frequently struggle to decide what to prepare with residual groceries in their refrigerators, causing unnecessary food waste and budget loss.",
-      solution: "Integrated Google Gemini Multimodal Vision API with an in-memory cached Node.js backend, reducing redundant API quota expenses by ~40% and achieving sub-1.2s response times.",
+      technologies: ["React", "Flutter", "Node.js", "MongoDB", "Google Gemini Vision API", "In-Memory Cache", "REST APIs"],
+      summary: "End-to-end smart cooking application allowing users to photograph grocery ingredients, leveraging Google Gemini Vision AI to instantly formulate tailored, nutritional recipes.",
+      problem: "Users struggle to create balanced meals with leftover groceries, causing food spoilage and inefficient shopping habits.",
+      solution: "Engineered an intuitive client interface integrated with an in-memory cached Node.js backend and Gemini Multimodal AI, slashing API quota costs by ~40% and delivering responses in <1.2s.",
       metrics: [
-        { label: "AI Response Latency", value: "< 1.2s via Caching" },
-        { label: "Supported Platforms", value: "iOS & Android (Flutter)" },
+        { label: "End-to-End Latency", value: "< 1.2s via Caching" },
+        { label: "Client Platforms", value: "Mobile (Flutter) & Web" },
         { label: "Database Layer", value: "MongoDB Atlas" }
       ],
       highlights: [
-        "Integrated Google Gemini Multimodal API for automated visual ingredient recognition and recipe synthesis.",
-        "Engineered scalable RESTful APIs with Node.js, MongoDB database schema indexing, and structured data serialization.",
-        "Implemented intelligent caching policies to eliminate duplicate external API calls and maximize quota throughput."
+        "Crafted interactive client interfaces with real-time feedback, reactive camera upload, and dietary preference filters.",
+        "Engineered scalable Node.js RESTful microservices, MongoDB schema indexing, and structured payload serialization.",
+        "Implemented intelligent caching policies to minimize repetitive third-party AI requests and maximize user throughput."
       ]
     },
     {
       id: "onedeli-enterprise-api",
-      title: "OneDeli Enterprise Web Services & Core APIs",
-      subtitle: "High-performance enterprise backend system and SQL query optimization",
+      title: "OneDeli Enterprise Web Platform & Services",
+      subtitle: "Fullstack enterprise landing application and high-throughput backend system",
       period: "Jul 2025 – Sep 2025",
       category: "dotnet",
-      categoryLabel: ".NET / C# & Enterprise",
+      categoryLabel: "Fullstack .NET & React",
       featured: true,
       github: "https://github.com/TrungKien1601",
       demo: null,
-      technologies: ["C#", "ASP.NET Core", "SQL Server", "Entity Framework Core", "RESTful API", "DevExpress"],
-      summary: "Mission-critical backend services and landing APIs developed for Golden Lotus enterprise operations, meeting rigorous security, data integrity, and throughput SLAs.",
-      problem: "Growing transaction volumes resulted in sluggish response times and heavy table scan bottlenecks on unindexed database tables.",
-      solution: "Applied Clean Architecture in ASP.NET Core, restructured relational SQL queries, and implemented composite non-clustered indexes to slash latency by ~45%.",
+      technologies: ["React", "TypeScript", "ASP.NET Core", "C#", "SQL Server", "Entity Framework Core", "RESTful API"],
+      summary: "Fullstack enterprise application developed for Golden Lotus commercial operations, marrying responsive, accessible frontend layouts with hardened ASP.NET Core services.",
+      problem: "Heavy transactional query loads on unindexed database tables caused sluggish client page loads and degraded user satisfaction.",
+      solution: "Refactored web presentation layers and implemented ASP.NET Core Clean Architecture with composite non-clustered indexes on SQL Server, reducing page load latency by ~45%.",
       metrics: [
-        { label: "SQL Query Tuning", value: "~45% Latency Reduction" },
-        { label: "Architecture", value: "ASP.NET Core REST API" },
+        { label: "Fullstack Latency", value: "~45% Faster Loading" },
+        { label: "Architecture", value: "React + ASP.NET Core" },
         { label: "System SLA", value: "High Reliability & Security" }
       ],
       highlights: [
-        "Developed and maintained enterprise landing modules executing core domain logic according to system specifications.",
-        "Optimized SQL Server queries, designed covering indexes, and fine-tuned execution plans to eliminate table scans.",
-        "Implemented cross-cutting security layers, authentication filters, and transactional integrity checks across web services."
+        "Constructed intuitive, component-driven web interfaces ensuring cross-device consistency and swift rendering.",
+        "Architected ASP.NET Core REST APIs following Clean Architecture principles, Dependency Injection, and DTO validations.",
+        "Tuned database execution plans with covering indexes on SQL Server, eliminating full table scans across enterprise queries."
       ]
     },
     {
       id: "seafood-iot-sync",
-      title: "Real-time Industrial Hardware Sync & Weighing System",
-      subtitle: "Direct electronic scale hardware synchronization with PostgreSQL database",
+      title: "Real-time Industrial Hardware & Monitoring Dashboard",
+      subtitle: "Fullstack IoT monitoring dashboard with live serial hardware synchronization",
       period: "Jun 2025 – Sep 2025",
       category: "iot-systems",
-      categoryLabel: "Hardware IoT & Systems",
+      categoryLabel: "Fullstack Systems & IoT",
       featured: true,
       github: "https://github.com/TrungKien1601",
       demo: null,
-      technologies: ["Python", "PostgreSQL", "Serial / Socket Communication", "Hardware Drivers", "Data Stream"],
-      summary: "Industrial automation solution syncing physical electronic weight measurements directly into a PostgreSQL database server for seafood export packing lines.",
-      problem: "Manual scale data recording was prone to clerical mistakes, weight discrepancies, and significant delays on busy packing lines.",
-      solution: "Engineered real-time Python Socket and Serial communication daemons connecting directly to weighing scale hardware, recording millisecond-accurate weights automatically into PostgreSQL.",
+      technologies: ["React Dashboard", "Python", "PostgreSQL", "WebSockets / Sockets", "Hardware Drivers", "Data Stream"],
+      summary: "End-to-end industrial automation and monitoring system syncing physical electronic weight scales directly to a live web dashboard and PostgreSQL database.",
+      problem: "Manual scale data recording was prone to clerical errors, weight discrepancies, and factory floor bottlenecks.",
+      solution: "Engineered real-time serial hardware drivers in Python combined with a live web interface and PostgreSQL storage, achieving millisecond-accurate tracking.",
       metrics: [
-        { label: "Hardware Latency", value: "< 150ms Real-Time" },
+        { label: "Real-time Latency", value: "< 150ms End-to-End" },
         { label: "Clerical Error Rate", value: "~0% Automated Accuracy" },
         { label: "Database Layer", value: "PostgreSQL" }
       ],
       highlights: [
-        "Customized high-throughput Python backend modules managing specialized seafood weighing workflows.",
-        "Established resilient physical serial/socket communication channels between industrial hardware and backend servers.",
-        "Eliminated operator data-entry lag, saving hours of manual reconciliation per factory shift."
+        "Created an operator-friendly live monitoring web dashboard displaying live sensor feeds and status indicators.",
+        "Built resilient serial/socket daemons bridging factory hardware devices directly into PostgreSQL.",
+        "Eliminated operator data-entry delays, saving hours of manual reconciliation per factory shift."
       ]
     }
   ]

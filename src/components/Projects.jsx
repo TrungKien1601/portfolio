@@ -16,10 +16,10 @@ export default function Projects() {
   const [selectedProject, setSelectedProject] = useState(null);
 
   const filterOptions = [
-    { id: 'all', label: 'All Projects' },
-    { id: 'dotnet', label: '.NET / C# & Enterprise' },
-    { id: 'mobile-ai', label: 'Mobile & Gemini AI' },
-    { id: 'iot-systems', label: 'Hardware IoT & Systems' }
+    { id: 'all', label: 'All Fullstack Projects' },
+    { id: 'dotnet', label: 'Fullstack .NET & React' },
+    { id: 'mobile-ai', label: 'Fullstack Mobile & AI' },
+    { id: 'iot-systems', label: 'Fullstack IoT & Systems' }
   ];
 
   const filteredProjects = activeFilter === 'all'
@@ -49,10 +49,10 @@ export default function Projects() {
             <span>Case Studies & Systems</span>
           </div>
           <h2 className="section-title">
-            Featured Systems & <span className="mz-neon-text">Case Studies</span>
+            Featured Fullstack & <span className="mz-neon-text">Case Studies</span>
           </h2>
           <p className="section-subtitle">
-            Real-world software solutions demonstrating clean architecture, execution plan optimization, and robust domain implementations.
+            Production-grade fullstack software solutions demonstrating modern client interfaces, scalable server APIs, and database performance tuning.
           </p>
         </div>
 

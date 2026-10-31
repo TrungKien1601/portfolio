@@ -21,7 +21,7 @@ export default function Footer() {
               <span className="mz-neon-dot" style={{ fontSize: '1.35rem', fontWeight: 800 }}>.dev</span>
             </div>
             <p style={{ fontSize: '0.9rem', color: 'var(--text-muted)' }}>
-              Software Engineer &middot; Specializing in .NET, C#, SQL Server & High-Performance Distributed Systems.
+              Fullstack Developer &middot; Specializing in React, TypeScript, .NET 9, SQL Server & Modern Web Systems.
             </p>
           </div>
 
