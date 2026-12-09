@@ -13,10 +13,10 @@ export default function Experience() {
             <span>Work Experience & Track Record</span>
           </div>
           <h2 className="section-title">
-            Enterprise & <span className="mz-neon-text">Industry Experience</span>
+            Work & <span className="mz-neon-text">Industry Experience</span>
           </h2>
           <p className="section-subtitle">
-            Hands-on engineering experience developing backend services, optimizing relational databases, and integrating IoT hardware in commercial environments.
+            7 months of hands-on experience developing RESTful APIs, optimizing SQL Server & PostgreSQL queries, and automating real-time hardware workflows.
           </p>
         </div>
 

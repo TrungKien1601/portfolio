@@ -3,7 +3,7 @@ import {
   FolderGit2, 
   Sparkles, 
   Server, 
-  Cpu, 
+  Database, 
   ArrowUpRight
 } from 'lucide-react';
 import { GithubIcon } from './SocialIcons';
@@ -16,10 +16,9 @@ export default function Projects() {
   const [selectedProject, setSelectedProject] = useState(null);
 
   const filterOptions = [
-    { id: 'all', label: 'All Fullstack Projects' },
-    { id: 'dotnet', label: 'Fullstack .NET & React' },
-    { id: 'mobile-ai', label: 'Fullstack Mobile & AI' },
-    { id: 'iot-systems', label: 'Fullstack IoT & Systems' }
+    { id: 'all', label: 'All Projects' },
+    { id: 'mobile-ai', label: 'Node.js / Flutter & Gemini AI' },
+    { id: 'web-fullstack', label: 'TypeScript / ReactJS & SQL Server' }
   ];
 
   const filteredProjects = activeFilter === 'all'
@@ -30,12 +29,10 @@ export default function Projects() {
     switch (category) {
       case 'mobile-ai':
         return <Sparkles size={28} color="#f59e0b" />;
-      case 'dotnet':
-        return <Server size={28} color="var(--primary)" />;
-      case 'iot-systems':
-        return <Cpu size={28} color="#10b981" />;
+      case 'web-fullstack':
+        return <Database size={28} color="var(--primary)" />;
       default:
-        return <FolderGit2 size={28} color="var(--primary)" />;
+        return <Server size={28} color="var(--primary)" />;
     }
   };
 
@@ -46,13 +43,13 @@ export default function Projects() {
         <div className="section-header">
           <div className="section-badge">
             <FolderGit2 size={14} />
-            <span>Case Studies & Systems</span>
+            <span>Featured Projects</span>
           </div>
           <h2 className="section-title">
-            Featured Fullstack & <span className="mz-neon-text">Case Studies</span>
+            Selected Projects & <span className="mz-neon-text">Case Studies</span>
           </h2>
           <p className="section-subtitle">
-            Production-grade fullstack software solutions demonstrating modern client interfaces, scalable server APIs, and database performance tuning.
+            Full-stack systems demonstrating modular Node.js/TypeScript APIs, ReactJS & Flutter clients, SQL Server transactions, and Gemini AI caching.
           </p>
         </div>
 
@@ -94,14 +91,14 @@ export default function Projects() {
 
                 {/* Tech tags */}
                 <div className="project-tags-cloud">
-                  {project.technologies.slice(0, 4).map((tech, idx) => (
+                  {project.technologies.slice(0, 5).map((tech, idx) => (
                     <span key={idx} className="mz-tech-tag">
                       {tech}
                     </span>
                   ))}
-                  {project.technologies.length > 4 && (
+                  {project.technologies.length > 5 && (
                     <span className="mz-tech-tag" style={{ color: 'var(--primary)', borderColor: 'var(--border-highlight)' }}>
-                      +{project.technologies.length - 4} more
+                      +{project.technologies.length - 5} more
                     </span>
                   )}
                 </div>

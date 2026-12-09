@@ -21,7 +21,7 @@ export default function Footer() {
               <span className="mz-neon-dot" style={{ fontSize: '1.35rem', fontWeight: 800 }}>.dev</span>
             </div>
             <p style={{ fontSize: '0.9rem', color: 'var(--text-muted)' }}>
-              Fullstack Developer &middot; Specializing in React, TypeScript, .NET 9, SQL Server & Modern Web Systems.
+              Junior Software Engineer (Node.js / Full-Stack) &middot; TypeScript, Express.js, ReactJS, SQL Server &amp; PostgreSQL.
             </p>
           </div>
 
@@ -59,7 +59,7 @@ export default function Footer() {
             </a>
 
             <a
-              href={`tel:${portfolioData.personal.phone}`}
+              href={`tel:${portfolioData.personal.phone.replace(/[^+\d]/g, '')}`}
               className="mz-footer-circle-btn"
               aria-label="Call Phone"
               title="Call Phone"

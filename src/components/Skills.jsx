@@ -9,16 +9,17 @@ import {
   Terminal, 
   FileCode, 
   Smartphone, 
-  Coffee, 
   Box, 
   Binary, 
   GitBranch, 
   Send, 
   Layout, 
-  Languages, 
-  MessageSquare,
   Wrench,
-  CheckCircle2
+  CheckCircle2,
+  Zap,
+  Shield,
+  Cloud,
+  Braces
 } from 'lucide-react';
 import { portfolioData } from '../data/portfolioData';
 
@@ -33,24 +34,26 @@ const getIconComponent = (iconName) => {
     Terminal: <Terminal size={20} />,
     FileCode: <FileCode size={20} />,
     Smartphone: <Smartphone size={20} />,
-    Coffee: <Coffee size={20} />,
     Box: <Box size={20} />,
     Binary: <Binary size={20} />,
     GitBranch: <GitBranch size={20} />,
     Send: <Send size={20} />,
     Layout: <Layout size={20} />,
-    Languages: <Languages size={20} />,
-    MessageSquare: <MessageSquare size={20} />
+    Zap: <Zap size={20} />,
+    Shield: <Shield size={20} />,
+    Cloud: <Cloud size={20} />,
+    Braces: <Braces size={20} />,
+    CheckCircle2: <CheckCircle2 size={20} />
   };
   return map[iconName] || <Code2 size={20} />;
 };
 
 export default function Skills() {
-  const [activeTab, setActiveTab] = useState(portfolioData.skills.categories[0].id);
+  const [activeTab, setActiveTab] = useState('all');
 
-  const currentCategory = portfolioData.skills.categories.find(
-    (c) => c.id === activeTab
-  ) || portfolioData.skills.categories[0];
+  const categoriesToDisplay = activeTab === 'all'
+    ? portfolioData.skills.categories
+    : portfolioData.skills.categories.filter((c) => c.id === activeTab);
 
   return (
     <section id="skills" className="section mz-section-darker">
@@ -59,18 +62,24 @@ export default function Skills() {
         <div className="section-header">
           <div className="section-badge">
             <Wrench size={14} />
-            <span>Tech Stack & Competencies</span>
+            <span>Technical Skills</span>
           </div>
           <h2 className="section-title">
             Technical <span className="mz-neon-text">Ecosystem & Stack</span>
           </h2>
           <p className="section-subtitle">
-            Battle-tested technologies and engineering methodologies applied across real-world enterprise systems.
+            Core languages, frameworks, databases, and DevOps tools applied across production and academic projects.
           </p>
         </div>
 
         {/* Categories Tab Bar */}
         <div className="skills-tabs">
+          <button
+            className={`skill-tab-btn ${activeTab === 'all' ? 'active' : ''}`}
+            onClick={() => setActiveTab('all')}
+          >
+            <span>All Skills</span>
+          </button>
           {portfolioData.skills.categories.map((cat) => (
             <button
               key={cat.id}
@@ -82,23 +91,34 @@ export default function Skills() {
           ))}
         </div>
 
-        {/* Modern Skills Grid */}
-        <div className="mz-skills-grid">
-          {currentCategory.skills.map((skill, idx) => (
-            <div key={idx} className="glass-card mz-skill-card">
-              <div className="mz-skill-top">
-                <div className="mz-skill-icon-circle">
-                  {getIconComponent(skill.icon)}
-                </div>
-                <span className="mz-skill-badge">{skill.tag}</span>
+        {/* Grouped Skills View */}
+        <div className="mz-skills-groups">
+          {categoriesToDisplay.map((category) => (
+            <div key={category.id} className="mz-skill-category-block">
+              <div className="mz-skill-category-header">
+                <h3 className="mz-skill-category-title">{category.name}</h3>
+                <span className="mz-skill-category-count">{category.skills.length} skills</span>
               </div>
 
-              <div className="mz-skill-content">
-                <h3 className="mz-skill-title">{skill.name}</h3>
-                <div className="mz-skill-status">
-                  <CheckCircle2 size={14} color="var(--primary)" />
-                  <span>Production Ready</span>
-                </div>
+              <div className="mz-skills-grid">
+                {category.skills.map((skill, idx) => (
+                  <div key={idx} className="glass-card mz-skill-card">
+                    <div className="mz-skill-top">
+                      <div className="mz-skill-icon-circle">
+                        {getIconComponent(skill.icon)}
+                      </div>
+                      <span className="mz-skill-badge">{skill.tag}</span>
+                    </div>
+
+                    <div className="mz-skill-content">
+                      <h4 className="mz-skill-title">{skill.name}</h4>
+                      <div className="mz-skill-status">
+                        <CheckCircle2 size={14} color="var(--primary)" />
+                        <span>Applied in Projects</span>
+                      </div>
+                    </div>
+                  </div>
+                ))}
               </div>
             </div>
           ))}

@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import { Play, Zap, AlertTriangle, CheckCircle2, Database, Sparkles } from 'lucide-react';
+import { Play, AlertTriangle, CheckCircle2, Database, Sparkles } from 'lucide-react';
 
 export default function SqlBenchmarkSimulator() {
   const [indexEnabled, setIndexEnabled] = useState(false);
@@ -27,10 +27,10 @@ export default function SqlBenchmarkSimulator() {
           </div>
           <div>
             <h4 style={{ fontSize: '1.1rem', fontWeight: 700, margin: 0 }}>
-              SQL Performance Benchmark Lab
+              SQL Server Query & Index Simulation
             </h4>
             <span style={{ fontSize: '0.78rem', color: 'var(--text-muted)' }}>
-              Simulating high-throughput query on 1,200,000 production records
+              Interactive execution plan playground comparing Table Scan vs Covering Index Seek
             </span>
           </div>
         </div>
@@ -38,7 +38,7 @@ export default function SqlBenchmarkSimulator() {
         {/* Toggle Switch */}
         <div className="mz-sql-toggle-wrap">
           <span style={{ fontSize: '0.82rem', fontWeight: 600, color: indexEnabled ? 'var(--primary)' : 'var(--text-muted)' }}>
-            Non-Clustered Index
+            Covering Index
           </span>
           <button
             className={`mz-toggle-switch ${indexEnabled ? 'active' : ''}`}
@@ -54,17 +54,17 @@ export default function SqlBenchmarkSimulator() {
       <div className="mz-sql-code-box">
         <pre className="mz-sql-code">
           <code>
-            <span className="syntax-keyword">SELECT</span> TotalAmount, CustomerStatus <br />
-            <span className="syntax-keyword">FROM</span> dbo.Orders <br />
-            <span className="syntax-keyword">WHERE</span> TenantId = <span className="syntax-string">'GL_VN_2025'</span> <br />
-            &nbsp;&nbsp;<span className="syntax-keyword">AND</span> CreatedAt &gt;= <span className="syntax-string">'2025-01-01'</span> <br />
-            <span className="syntax-keyword">ORDER BY</span> CreatedAt <span className="syntax-keyword">DESC</span>;
+            <span className="syntax-keyword">SELECT</span> o.OrderId, o.Status, i.AvailableStock <br />
+            <span className="syntax-keyword">FROM</span> dbo.Orders o <br />
+            <span className="syntax-keyword">INNER JOIN</span> dbo.Inventory i <span className="syntax-keyword">ON</span> o.SkuId = i.SkuId <br />
+            <span className="syntax-keyword">WHERE</span> o.WarehouseId = <span className="syntax-string">@WarehouseId</span> <br />
+            <span className="syntax-keyword">ORDER BY</span> o.CreatedAt <span className="syntax-keyword">DESC</span>;
           </code>
         </pre>
         {indexEnabled && (
           <div className="mz-index-applied-notice">
             <Sparkles size={14} color="#10b981" />
-            <span>Applied: CREATE NONCLUSTERED INDEX IX_Orders_Tenant_CreatedAt ON dbo.Orders(TenantId, CreatedAt DESC) INCLUDE(TotalAmount, CustomerStatus);</span>
+            <span>Applied: CREATE NONCLUSTERED INDEX IX_Orders_Warehouse_CreatedAt ON dbo.Orders(WarehouseId, CreatedAt DESC) INCLUDE(Status, SkuId);</span>
           </div>
         )}
       </div>
@@ -77,7 +77,7 @@ export default function SqlBenchmarkSimulator() {
           disabled={isRunning}
         >
           <Play size={14} />
-          <span>{isRunning ? 'Executing Query...' : 'Run Benchmark Test'}</span>
+          <span>{isRunning ? 'Simulating Execution...' : 'Run Simulation'}</span>
         </button>
 
         {benchmarked && (
@@ -86,14 +86,14 @@ export default function SqlBenchmarkSimulator() {
               <div className="mz-bench-badge emerald">
                 <CheckCircle2 size={16} />
                 <span>
-                  <strong>18ms</strong> (Index Seek &middot; ~46x faster than Table Scan)
+                  <strong>Index Seek</strong> &middot; Reduced logical reads &amp; lower lock contention
                 </span>
               </div>
             ) : (
               <div className="mz-bench-badge amber">
                 <AlertTriangle size={16} />
                 <span>
-                  <strong>842ms</strong> (Table Scan &middot; Full scan of 1,200,000 unindexed rows)
+                  <strong>Table Scan</strong> &middot; High I/O cost &amp; lock contention risk
                 </span>
               </div>
             )}

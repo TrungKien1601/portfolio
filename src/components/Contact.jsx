@@ -69,7 +69,7 @@ export default function Contact() {
             Connect & <span className="mz-neon-text">Career Opportunities</span>
           </h2>
           <p className="section-subtitle">
-            I am always open to discussing new engineering opportunities, backend architecture challenges, or full-time Software Engineer positions.
+            I am open to Junior Software Engineer (Node.js / Full-Stack) opportunities, building RESTful APIs, and growing within an agile engineering team.
           </p>
         </div>
 
@@ -211,7 +211,7 @@ export default function Contact() {
                   name="subject"
                   value={formData.subject}
                   onChange={handleChange}
-                  placeholder="Software Engineer Interview Invitation / System Consultation"
+                  placeholder="Junior Software Engineer Interview / Full-Stack Opportunity"
                   className="form-input"
                 />
               </div>

@@ -1,17 +1,17 @@
 import React, { useState, useEffect } from 'react';
 import { 
   ArrowRight, 
-  Download, 
   Mail, 
+  Phone,
   Sparkles, 
   Code2, 
   Database, 
   Layout, 
-  Cpu, 
+  Server, 
   User, 
   Terminal as TerminalIcon, 
   Zap,
-  Flame,
+  Briefcase,
   Award
 } from 'lucide-react';
 import { GithubIcon, LinkedinIcon } from './SocialIcons';
@@ -19,12 +19,7 @@ import { portfolioData } from '../data/portfolioData';
 import TerminalMockup from './TerminalMockup';
 
 export default function Hero() {
-  const roles = [
-    "Fullstack Developer",
-    "React & .NET Specialist",
-    "Fullstack Software Engineer",
-    "Cloud & API Architect"
-  ];
+  const roles = portfolioData.personal.secondaryRoles;
 
   // True Typewriter Effect (MZCode01 Signature)
   const [currentRoleIndex, setCurrentRoleIndex] = useState(0);
@@ -53,7 +48,7 @@ export default function Hero() {
     }, speed);
 
     return () => clearTimeout(timer);
-  }, [currentText, isDeleting, currentRoleIndex]);
+  }, [currentText, isDeleting, currentRoleIndex, roles]);
 
   const scrollToSection = (id) => {
     const el = document.getElementById(id);
@@ -72,7 +67,7 @@ export default function Hero() {
             {/* Top Status Pill */}
             <div className="mz-greeting-badge">
               <span className="mz-pulse-dot"></span>
-              <span>Available for Fullstack Engineering Roles</span>
+              <span>{portfolioData.personal.status}</span>
             </div>
 
             {/* Main Headline */}
@@ -90,10 +85,9 @@ export default function Hero() {
               </div>
             </div>
 
-            {/* English Bio Paragraph */}
+            {/* CV-Aligned Bio Paragraph */}
             <p className="hero-description">
-              Fullstack Developer graduated from <strong>Van Lang University</strong> with a solid foundation in Object-Oriented Programming (OOP) and modern web architectures. 
-              Specializing in bridging responsive <strong>React / TypeScript</strong> frontend interfaces with high-performance <strong>.NET / C#</strong> backend services, database query optimization, and scalable cloud solutions.
+              Junior Software Engineer with <strong>7 months</strong> of hands-on experience developing and optimizing web applications, RESTful APIs, and database-driven features using <strong>Node.js, TypeScript, and ReactJS</strong>. Solid foundation in relational/NoSQL data modeling, SQL query optimization, and integrating Generative AI APIs.
             </p>
 
             {/* Circular Social Media Icons */}
@@ -130,12 +124,12 @@ export default function Hero() {
               </a>
 
               <a 
-                href={`tel:${portfolioData.personal.phone}`}
+                href={`tel:${portfolioData.personal.phone.replace(/[^+\d]/g, '')}`}
                 className="mz-social-btn"
                 aria-label="Call Phone"
                 title={`Call / Phone: ${portfolioData.personal.phone}`}
               >
-                <Cpu size={19} />
+                <Phone size={19} />
               </a>
             </div>
 
@@ -145,15 +139,15 @@ export default function Hero() {
                 className="btn btn-pill btn-neon-primary"
                 onClick={() => scrollToSection('contact')}
               >
-                <Download size={18} />
-                <span>Download CV & Contact</span>
+                <Mail size={18} />
+                <span>Hire Me & Contact</span>
               </button>
 
               <button
                 className="btn btn-pill btn-neon-outline"
                 onClick={() => scrollToSection('projects')}
               >
-                <span>View Fullstack Projects</span>
+                <span>View Projects</span>
                 <ArrowRight size={18} />
               </button>
             </div>
@@ -161,24 +155,24 @@ export default function Hero() {
             {/* Tech Badges Footer */}
             <div className="hero-tech-pills">
               <span className="tech-pill">
-                <Layout size={14} color="#00eeff" />
-                <span>React & TypeScript</span>
+                <Server size={14} color="#00eeff" />
+                <span>Node.js & Express.js</span>
               </span>
               <span className="tech-pill">
                 <Code2 size={14} color="#00eeff" />
-                <span>.NET 9 / C#</span>
+                <span>TypeScript</span>
               </span>
               <span className="tech-pill">
-                <Database size={14} color="#00eeff" />
-                <span>SQL Server & PostgreSQL</span>
+                <Layout size={14} color="#00eeff" />
+                <span>ReactJS & Tailwind</span>
               </span>
               <span className="tech-pill">
-                <Cpu size={14} color="#10b981" />
-                <span>Node.js & REST APIs</span>
+                <Database size={14} color="#10b981" />
+                <span>PostgreSQL & SQL Server</span>
               </span>
               <span className="tech-pill">
                 <Sparkles size={14} color="#f59e0b" />
-                <span>Docker & Cloud</span>
+                <span>MongoDB & Redis</span>
               </span>
             </div>
           </div>
@@ -225,19 +219,19 @@ export default function Hero() {
                     <Zap size={18} color="#00eeff" />
                   </div>
                   <div>
-                    <div className="badge-title">Fullstack .NET & React</div>
-                    <div className="badge-sub">End-to-End Web Architecture</div>
+                    <div className="badge-title">Node.js / Full-Stack</div>
+                    <div className="badge-sub">TypeScript, Express & ReactJS</div>
                   </div>
                 </div>
 
                 {/* Floating Badge 2: Bottom Left */}
                 <div className="mz-floating-badge badge-bottom-left">
                   <div className="badge-icon-box emerald-glow">
-                    <Flame size={18} color="#10b981" />
+                    <Briefcase size={18} color="#10b981" />
                   </div>
                   <div>
-                    <div className="badge-title">~45% Faster Loading</div>
-                    <div className="badge-sub">Database & API Tuning</div>
+                    <div className="badge-title">7 Months Experience</div>
+                    <div className="badge-sub">Golden Lotus & Valley Campus</div>
                   </div>
                 </div>
 
@@ -248,7 +242,7 @@ export default function Hero() {
                   </div>
                   <div>
                     <div className="badge-title">Van Lang University</div>
-                    <div className="badge-sub">B.S. Software Engineering</div>
+                    <div className="badge-sub">B.Eng. Software Engineering</div>
                   </div>
                 </div>
               </div>

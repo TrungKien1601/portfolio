@@ -1,5 +1,5 @@
 import React, { useState, useEffect } from 'react';
-import { Sun, Moon, Download, Menu, X } from 'lucide-react';
+import { Sun, Moon, Mail, Menu, X } from 'lucide-react';
 import { portfolioData } from '../data/portfolioData';
 
 export default function Navbar({ theme, toggleTheme }) {
@@ -90,13 +90,13 @@ export default function Navbar({ theme, toggleTheme }) {
             {theme === 'dark' ? <Sun size={18} /> : <Moon size={18} />}
           </button>
 
-          {/* Download CV CTA */}
+          {/* Contact / Hire Me CTA */}
           <button
             className="btn btn-pill btn-neon-outline btn-sm"
             onClick={() => handleNavClick('contact')}
           >
-            <Download size={15} />
-            <span>Download CV / Hire Me</span>
+            <Mail size={15} />
+            <span>Hire Me / Contact</span>
           </button>
 
           {/* Mobile Menu Button */}
@@ -131,8 +131,8 @@ export default function Navbar({ theme, toggleTheme }) {
             style={{ width: '100%', marginTop: '0.8rem' }}
             onClick={() => handleNavClick('contact')}
           >
-            <Download size={16} />
-            <span>Download CV & Contact</span>
+            <Mail size={16} />
+            <span>Hire Me & Contact</span>
           </button>
         </div>
       )}
