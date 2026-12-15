@@ -265,7 +265,7 @@ export const EngineerCard: React.FC = () => {
           <span>Live Full-Stack Mock &middot; Node.js &amp; ReactJS</span>
         </div>
         <button
-          className="btn btn-primary btn-sm"
+          className="btn btn-pill btn-neon-primary btn-sm"
           onClick={handleRun}
           disabled={isRunning}
           style={{ padding: '0.35rem 0.85rem', fontSize: '0.78rem' }}

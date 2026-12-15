@@ -1,9 +1,11 @@
 import React, { useEffect } from 'react';
+import { createPortal } from 'react-dom';
 import { X, CheckCircle2, AlertCircle, Lightbulb } from 'lucide-react';
 import { GithubIcon } from './SocialIcons';
 
 export default function ProjectModal({ project, onClose }) {
   useEffect(() => {
+    if (!project) return;
     const handleKeyDown = (e) => {
       if (e.key === 'Escape') onClose();
     };
@@ -11,14 +13,20 @@ export default function ProjectModal({ project, onClose }) {
     document.body.style.overflow = 'hidden';
     return () => {
       window.removeEventListener('keydown', handleKeyDown);
-      document.body.style.overflow = 'auto';
+      document.body.style.overflow = '';
     };
-  }, [onClose]);
+  }, [project, onClose]);
 
   if (!project) return null;
 
-  return (
-    <div className="modal-overlay" onClick={onClose}>
+  return createPortal(
+    <div
+      className="modal-overlay"
+      onClick={onClose}
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="project-modal-title"
+    >
       <div className="modal-content" onClick={(e) => e.stopPropagation()}>
         {/* Close Button */}
         <button className="modal-close-btn" onClick={onClose} aria-label="Close modal">
@@ -26,9 +34,9 @@ export default function ProjectModal({ project, onClose }) {
         </button>
 
         {/* Modal Header */}
-        <div style={{ paddingRight: '2.5rem' }}>
+        <div style={{ paddingRight: '2.75rem' }}>
           <span className="mz-card-badge">{project.categoryLabel}</span>
-          <h2 style={{ fontSize: '1.8rem', marginTop: '0.4rem', marginBottom: '0.35rem' }}>
+          <h2 id="project-modal-title" style={{ fontSize: '1.75rem', marginTop: '0.45rem', marginBottom: '0.35rem' }}>
             {project.title}
           </h2>
           <p style={{ color: 'var(--text-muted)', fontSize: '0.92rem' }}>
@@ -71,7 +79,7 @@ export default function ProjectModal({ project, onClose }) {
         {/* Technical Highlights */}
         <div style={{ marginBottom: '1.6rem' }}>
           <h4 style={{ fontSize: '1rem', marginBottom: '0.75rem', color: 'var(--text-primary)' }}>
-            Key Technical Implementations & Results:
+            Key Technical Implementations &amp; Results:
           </h4>
           <ul style={{ listStyle: 'none', display: 'flex', flexDirection: 'column', gap: '0.65rem' }}>
             {project.highlights.map((h, idx) => (
@@ -86,7 +94,7 @@ export default function ProjectModal({ project, onClose }) {
         {/* Tech Badges */}
         <div style={{ marginBottom: '1.8rem' }}>
           <h4 style={{ fontSize: '0.85rem', color: 'var(--text-muted)', marginBottom: '0.5rem' }}>
-            Technologies & Frameworks:
+            Technologies &amp; Frameworks:
           </h4>
           <div style={{ display: 'flex', flexWrap: 'wrap', gap: '0.45rem' }}>
             {project.technologies.map((t, idx) => (
@@ -98,7 +106,7 @@ export default function ProjectModal({ project, onClose }) {
         </div>
 
         {/* Actions */}
-        <div style={{ display: 'flex', gap: '1rem', borderTop: '1px solid var(--border-subtle)', paddingTop: '1.25rem' }}>
+        <div className="modal-actions-row">
           <a
             href={project.github}
             target="_blank"
@@ -114,6 +122,7 @@ export default function ProjectModal({ project, onClose }) {
           </button>
         </div>
       </div>
-    </div>
+    </div>,
+    document.body
   );
 }

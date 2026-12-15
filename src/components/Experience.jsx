@@ -47,7 +47,7 @@ export default function Experience() {
                   </div>
                 </div>
 
-                <div style={{ display: 'flex', alignItems: 'center', gap: '6px', color: 'var(--text-muted)', fontSize: '0.85rem', marginBottom: '1.2rem', paddingLeft: '3.6rem' }}>
+                <div className="mz-exp-meta">
                   <MapPin size={13} />
                   <span>{exp.location} &middot; <strong style={{ color: 'var(--primary)' }}>{exp.type}</strong></span>
                 </div>

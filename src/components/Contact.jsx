@@ -1,4 +1,5 @@
 import React, { useState } from 'react';
+import { createPortal } from 'react-dom';
 import { 
   Mail, 
   Phone, 
@@ -242,11 +243,12 @@ export default function Contact() {
         </div>
 
         {/* Floating Toast Notice */}
-        {toastMessage && (
+        {toastMessage && createPortal(
           <div className="toast-notice">
             <Check size={18} />
             <span>{toastMessage}</span>
-          </div>
+          </div>,
+          document.body
         )}
       </div>
     </section>
