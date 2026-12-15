@@ -16,7 +16,7 @@ export const portfolioData = {
     phone: "(+84) 785 624 368",
     github: "https://github.com/TrungKien1601",
     githubUser: "TrungKien1601",
-    linkedin: "https://linkedin.com/in/trung-kien-nguyen",
+    linkedin: "https://www.linkedin.com/in/trung-ki%C3%AAn-nguy%E1%BB%85n-8b7a72348/",
     linkedinUser: "trung-kien-nguyen",
     website: "https://trungkien-poforliio.vercel.app",
     summary: `Junior Software Engineer with 7 months of hands-on experience developing and optimizing web applications, RESTful APIs, and database-driven features using Node.js, TypeScript, and ReactJS. Solid foundation in relational/NoSQL data modeling, SQL query optimization, and integrating Generative AI APIs. Eager to contribute clean, maintainable code and grow within an agile engineering team.`,
